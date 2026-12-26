@@ -59,8 +59,8 @@ The accompanying Excel workbook provides a 12-month financial plan covering:
 
 | File | Description |
 |---|---|
-| `Beyond_big4_winter consulting.pdf` | Complete business strategy and launch roadmap |
-| `Beyond_big4_Financial_Model.xlsx` | Integrated 12-month financial model |
+| [📊 View Strategy Deck (PDF)](./Beyond_big4_winter%20consulting.pdf) | Complete business strategy and launch roadmap |
+| [📈 Download Financial Model (Excel)](./Beyond_big4_financial%20model.xlsx) | Integrated 12-month financial model |
 
 ## Our Approach
 
